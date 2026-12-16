@@ -8,7 +8,7 @@ I am interested in leveraging data analytics, business strategy, and visualizati
 
 **Technical Skills:** Tableau, Power BI, Excel, Python, R, SQL, Adobe Express, and Generative AI
 
-[Tableau Public] [((https://public.tableau.com/app/profile/annie.scarangella/vizzes))] · [LinkedIn] [((https://www.linkedin.com/in/anne-scarangella-/))]
+[Tableau Public](https://public.tableau.com/app/profile/annie.scarangella/vizzes) · [LinkedIn](https://www.linkedin.com/in/anne-scarangella-/)
 
 ---
 
@@ -22,7 +22,7 @@ I am interested in leveraging data analytics, business strategy, and visualizati
 
 **Built with:** Excel, Tableau (calculated fields, data relationships, exploratory and explanatory dashboards, and intentional focus color)
 
-[View the interactive dashboard on Tableau Public] [(https://public.tableau.com/app/profile/annie.scarangella/viz/AdvancinginTableauassignment/AccountPortfolioDashboard)]
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/annie.scarangella/viz/AdvancinginTableauassignment/AccountPortfolioDashboard)
 
 ### Improve Inside Sales Profitability: Address a $16.8K Net Contribution Loss
 
