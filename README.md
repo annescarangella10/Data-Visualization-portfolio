@@ -8,7 +8,7 @@ I am interested in leveraging data analytics, business strategy, and visualizati
 
 **Technical Skills:** Tableau, Power BI, Excel, Python, R, SQL, Adobe Express, and Generative AI
 
-[Tableau Public]((https://public.tableau.com/app/profile/annie.scarangella/vizzes)) · [LinkedIn]((https://www.linkedin.com/in/anne-scarangella-/))
+[Tableau Public] ((https://public.tableau.com/app/profile/annie.scarangella/vizzes)) · [LinkedIn] ((https://www.linkedin.com/in/anne-scarangella-/))
 
 ---
 
