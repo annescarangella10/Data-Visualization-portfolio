@@ -76,13 +76,13 @@ I am interested in leveraging data analytics, business strategy, and visualizati
 
 Developed skills in data modeling, DAX measures, interactive reporting, conditional formatting, and dashboard design to support ongoing business performance monitoring.
 
-[View training certificates](https://github.com/annescarangella10/Data-Visualization-portfolio/blob/main/Certifications/Intro%20to%20power%20bi.png) · [View Power BI training story on Tableau Public](https://public.tableau.com/views/PowerBITrainingCert/PowerBIStory)
+[View training certificates](https://github.com/annescarangella10/Data-Visualization-portfolio/tree/main/power-bi) · [View Power BI training story on Tableau Public](https://public.tableau.com/views/PowerBITrainingCert/PowerBIStory)
 
 ### Adobe Express
 
 Completed training in visual communication, brand development, data storytelling, and executive presentation design. Applied these skills to develop professional, decision-focused business communication materials.
 
-[View Adobe projects, training, and credentials](https://github.com/annescarangella10/Data-Visualization-portfolio/blob/main/Certifications/data-storytelling.png)
+[View Adobe projects, training, and credentials](https://github.com/annescarangella10/Data-Visualization-portfolio/tree/main/adobe)
 
 ### AI Fluency
 
@@ -90,7 +90,7 @@ Completed training in visual communication, brand development, data storytelling
 
 Developed skills in the effective, responsible, and intentional use of generative AI tools to support analytical workflows, evaluate outputs, and improve business communication.
 
-[View AI Fluency certificate and AI work samples](https://github.com/annescarangella10/Data-Visualization-portfolio/blob/main/AI%20Fluency%20Certificate.pdf)
+[View AI Fluency certificate and AI work samples](https://github.com/annescarangella10/Data-Visualization-portfolio/tree/main/ai)
 
 ---
 
@@ -98,5 +98,5 @@ Developed skills in the effective, responsible, and intentional use of generativ
 
 I use generative AI tools, including ChatGPT and Adobe Firefly, to support brainstorming, technical troubleshooting, visualization critiques, written communication, and presentation development. I critically evaluate AI-generated recommendations, independently validate analytical results, and maintain responsibility for my calculations, business recommendations, and final deliverables rather than relying on AI to determine conclusions.
 
-[View AI-related work and usage documentation](./ai/)
+[View AI-related work and usage documentation](https://github.com/annescarangella10/Data-Visualization-portfolio/blob/main/ai/README.md)
 
