@@ -56,7 +56,7 @@ I am interested in leveraging data analytics, business strategy, and visualizati
 
 - **Southwest Office Solutions | Tables Profitability Executive Briefing:** Developed a data-driven executive briefing recommending a category-wide pricing and cost review of Tables, supported by product and customer-segment profitability analysis. [View PDF](https://github.com/annescarangella10/Data-Visualization-portfolio/blob/main/scarangella-data-storytelling%20(1).pdf)· [View Adobe Express project](https://new.express.adobe.com/id/urn:aaid:sc:US:2540c7f3-e311-5cd3-b6b2-aa413ed09ef5)
 
-- **Southwest Office Solutions | Pricing and Cost Optimization Pitch:** Developed an executive pitch recommending a six-week assessment to identify margin recovery opportunities through targeted pricing tests and cost evaluations. [View PDF](./adobe/scarangella-adobe-product-pitch%20%281%29.pdf) · [View Adobe Express project](https://new.express.adobe.com/id/urn:aaid:sc:US:5259bf43-67ee-543d-b211-6626dfeb9429)
+- **Southwest Office Solutions | Pricing and Cost Optimization Pitch:** Developed an executive pitch recommending a six-week assessment to identify margin recovery opportunities through targeted pricing tests and cost evaluations. [View PDF](https://github.com/annescarangella10/Data-Visualization-portfolio/blob/main/scarangella-adobe-product-pitch%20(1).pdf) · [View Adobe Express project](https://new.express.adobe.com/id/urn:aaid:sc:US:5259bf43-67ee-543d-b211-6626dfeb9429)
 
 ---
 
@@ -70,13 +70,13 @@ I am interested in leveraging data analytics, business strategy, and visualizati
 
 Developed skills in data modeling, DAX measures, interactive reporting, conditional formatting, and dashboard design to support ongoing business performance monitoring.
 
-[View training certificates](./power-bi/) · [View Power BI training story on Tableau Public](https://public.tableau.com/views/PowerBITrainingCert/PowerBIStory)
+[View training certificates](https://github.com/annescarangella10/Data-Visualization-portfolio/blob/main/Certifications/Intro%20to%20power%20bi.png) · [View Power BI training story on Tableau Public](https://public.tableau.com/views/PowerBITrainingCert/PowerBIStory)
 
 ### Adobe Express
 
 Completed training in visual communication, brand development, data storytelling, and executive presentation design. Applied these skills to develop professional, decision-focused business communication materials.
 
-[View Adobe projects, training, and credentials](./adobe/)
+[View Adobe projects, training, and credentials](https://github.com/annescarangella10/Data-Visualization-portfolio/blob/main/Certifications/data-storytelling.png)
 
 ### AI Fluency
 
@@ -84,7 +84,7 @@ Completed training in visual communication, brand development, data storytelling
 
 Developed skills in the effective, responsible, and intentional use of generative AI tools to support analytical workflows, evaluate outputs, and improve business communication.
 
-[View AI Fluency certificate and AI work samples](./ai/)
+[View AI Fluency certificate and AI work samples](https://github.com/annescarangella10/Data-Visualization-portfolio/blob/main/AI%20Fluency%20Certificate.pdf)
 
 ---
 
