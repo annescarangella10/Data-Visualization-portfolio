@@ -52,6 +52,12 @@ I am interested in leveraging data analytics, business strategy, and visualizati
 
 - **Bear Down Bank | Contactless Card Readiness:** Evaluated the existing card portfolio to identify which contactless card replacement batch should be prioritized and estimate the associated replacement costs. [View Tableau dashboard](https://public.tableau.com/views/cardportfolio_beardownbank/ExploratoryDash)
 
+-  **Growth Rate by Industry:** Visualized industry-level growth trends to support comparative business analysis. [View Tableau visualization](https://public.tableau.com/app/profile/annie.scarangella/viz/Techaccessassignment/Sheet1)
+
+- **Wine Price and Rating Analysis:** Compared wine categories by average price and rating to explore differences in product characteristics and perceived value. [View Tableau dashboard](https://public.tableau.com/app/profile/annie.scarangella/viz/TableauWineAnalysis_17548510926900/Dashboard1)
+
+- **Online Order Profitability:** Evaluated profitability across geographic locations to identify differences in business performance. [View Tableau dashboard](https://public.tableau.com/app/profile/annie.scarangella/viz/Statstutorial2_17529057841910/ProfitabilitybyLocation)
+
 ### Executive Communication and Data Storytelling
 
 - **Southwest Office Solutions | Tables Profitability Executive Briefing:** Developed a data-driven executive briefing recommending a category-wide pricing and cost review of Tables, supported by product and customer-segment profitability analysis. [View PDF](https://github.com/annescarangella10/Data-Visualization-portfolio/blob/main/scarangella-data-storytelling%20(1).pdf)· [View Adobe Express project](https://new.express.adobe.com/id/urn:aaid:sc:US:2540c7f3-e311-5cd3-b6b2-aa413ed09ef5)
