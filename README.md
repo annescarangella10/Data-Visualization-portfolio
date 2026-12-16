@@ -22,7 +22,7 @@ I am interested in leveraging data analytics, business strategy, and visualizati
 
 **Built with:** Excel, Tableau (calculated fields, data relationships, exploratory and explanatory dashboards, and intentional focus color)
 
-[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/annie.scarangella/viz/AdvancinginTableauassignment/AccountPortfolioDashboard)
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/annie.scarangella/viz/SouthwestOfficeSolutionsbyCategories/ExploratoryDash)
 
 ### Improve Inside Sales Profitability: Address a $16.8K Net Contribution Loss
 
@@ -32,7 +32,7 @@ I am interested in leveraging data analytics, business strategy, and visualizati
 
 **Built with:** Excel, Tableau (calculated fields, account segmentation, net contribution analysis, and explanatory dashboards)
 
-[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/annie.scarangella/viz/SouthwestOfficeSolutionsbyCategories/ExploratoryDash)
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/annie.scarangella/viz/AdvancinginTableauassignment/AccountPortfolioDashboard)
 
 ### Launch the Wildcat Rewards Pilot in Texas: 68 Eligible Customers
 
