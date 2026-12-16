@@ -32,7 +32,7 @@ I am interested in leveraging data analytics, business strategy, and visualizati
 
 **Built with:** Excel, Tableau (calculated fields, account segmentation, net contribution analysis, and explanatory dashboards)
 
-[View the interactive dashboard on Tableau Public](https://public.tableau.com/views/Advancingintableaupart2/AccountPortfolioDashboard)
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/annie.scarangella/viz/SouthwestOfficeSolutionsbyCategories/ExploratoryDash)
 
 ### Launch the Wildcat Rewards Pilot in Texas: 68 Eligible Customers
 
